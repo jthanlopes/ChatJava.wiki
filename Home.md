@@ -1,6 +1,8 @@
 # Chat com Java utilizando sockets
 **Disciplina: Redes de computadores**
+
 **Docente: Carlos Vinícius**
+
 **Discente: Jonathan Lopes**
 
 ### Descrição do projeto
