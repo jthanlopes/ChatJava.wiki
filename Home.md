@@ -1,5 +1,5 @@
 # Chat com Java utilizando sockets
-**Disciplina: Redes de computadores**
+**Disciplina: Redes de Computadores**
 
 **Docente: Carlos Vinícius**
 
